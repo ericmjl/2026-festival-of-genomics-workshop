@@ -4,6 +4,8 @@ Skill-Amplified AI for Biological Data Workshop
 
 Made with :heart: by Eric Ma (@ericmjl).
 
+**Workshop recording**: [Festival of Genomics Workshop on Agentic Data Science](https://youtu.be/SbpkwDF01MM)
+
 ## Setup Instructions (Workshop Participants)
 
 You need four things before the workshop begins:
